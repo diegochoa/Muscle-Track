@@ -1,0 +1,22 @@
+# --- Arduino IDE temporary build files ---
+/build/
+/bin/
+*.hex
+*.elf
+*.bin
+*.map
+
+# --- Local IDE configuration directories ---
+.settings/
+.vscode/
+.idea/
+*.local
+
+# --- OS generated files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs and temporary files ---
+*.log
+tmp/
+temp/
